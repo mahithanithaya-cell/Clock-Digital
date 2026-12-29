@@ -1,0 +1,31 @@
+Digital Clock Project
+
+About the Project
+
+The Digital Clock is a simple web development project that displays the current time in hours, minutes, and seconds. The clock updates automatically every second.
+
+Technologies Used
+
+- HTML – To create the structure.
+- CSS – To design and style the clock.
+- JavaScript – To display and update the time dynamically.
+
+Features
+
+- Displays real-time hours, minutes, and seconds.
+- Automatically updates every second.
+- Simple and user-friendly interface.
+- Responsive design.
+
+How to Run
+
+1. Download or clone the project.
+2. Open the project folder in VS Code.
+3. Open the "index.html" file in a browser.
+4. The digital clock will start automatically.
+
+Project Outcome
+
+This project helped me understand HTML structure, CSS styling, and JavaScript functions such as "setInterval()" and "Date()".
+
+Developed by: Mahitha
